@@ -25,4 +25,4 @@ python hangman.py
 - VS Code
 
 ## Author
-Aakanksha Gupta
+Akanksha Gupta
